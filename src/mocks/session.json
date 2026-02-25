@@ -1,0 +1,9 @@
+{
+  "sessionId": "ses_001",
+  "userId": "user_dev",
+  "exercise": "squat",
+  "startedAt": "2024-01-21T14:30:00Z",
+  "durationSec": 1200,
+  "totalSets": 3,
+  "totalReps": 30
+}

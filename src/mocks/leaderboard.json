@@ -1,0 +1,42 @@
+[
+  {
+    "rank": 1,
+    "name": "김철수",
+    "score": 98,
+    "workouts": 45,
+    "isMe": false,
+    "profileImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Felix"
+  },
+  {
+    "rank": 2,
+    "name": "이영희",
+    "score": 95,
+    "workouts": 38,
+    "isMe": false,
+    "profileImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Aneka"
+  },
+  {
+    "rank": 3,
+    "name": "박민준",
+    "score": 92,
+    "workouts": 32,
+    "isMe": false,
+    "profileImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Max"
+  },
+  {
+    "rank": 4,
+    "name": "나",
+    "score": 88,
+    "workouts": 24,
+    "isMe": true,
+    "profileImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Bae"
+  },
+  {
+    "rank": 5,
+    "name": "최서연",
+    "score": 85,
+    "workouts": 18,
+    "isMe": false,
+    "profileImage": "https://api.dicebear.com/7.x/avataaars/svg?seed=Lily"
+  }
+]

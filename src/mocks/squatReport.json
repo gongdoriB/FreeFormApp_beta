@@ -1,0 +1,50 @@
+{
+  "reportId": "rep_001",
+  "sessionId": "ses_001",
+  "overallScore": 88,
+  "metricsSummary": {
+    "balance": 85,
+    "stability": 92,
+    "rom": 88,
+    "tempoConsistency": 87
+  },
+  "sets": [
+    {
+      "setIndex": 1,
+      "repsDetected": 10,
+      "setScore": 90,
+      "repDetails": [
+        { "repIndex": 1, "leftAngleAvg": 92, "rightAngleAvg": 90, "leftRightDiff": 2, "stabilityScore": 95 },
+        { "repIndex": 2, "leftAngleAvg": 91, "rightAngleAvg": 89, "leftRightDiff": 2, "stabilityScore": 94 },
+        { "repIndex": 3, "leftAngleAvg": 88, "rightAngleAvg": 92, "leftRightDiff": 4, "stabilityScore": 88 },
+        { "repIndex": 4, "leftAngleAvg": 90, "rightAngleAvg": 90, "leftRightDiff": 0, "stabilityScore": 96 },
+        { "repIndex": 10, "leftAngleAvg": 89, "rightAngleAvg": 87, "leftRightDiff": 2, "stabilityScore": 91 }
+      ]
+    },
+    {
+      "setIndex": 2,
+      "repsDetected": 10,
+      "setScore": 86,
+      "repDetails": []
+    },
+    {
+      "setIndex": 3,
+      "repsDetected": 10,
+      "setScore": 88,
+      "repDetails": []
+    }
+  ],
+  "detectedIssues": [
+    {
+      "type": "imbalance",
+      "severity": "low",
+      "message": "3번째 렙에서 약간의 좌우 불균형이 감지되었습니다.",
+      "timestampSec": 45
+    }
+  ],
+  "aiAnalysis": {
+    "summary": "전반적으로 매우 안정적인 스쿼트 자세를 유지하고 계십니다. 코어 안정성이 높아 척추 정렬이 훌륭합니다.",
+    "strengths": ["높은 코어 안정성", "일관된 템포 유지"],
+    "improvements": ["세트 후반부 좌우 균형 집중", "가동 범위 소폭 확대"]
+  }
+}
